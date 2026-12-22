@@ -6,27 +6,32 @@
       <stop offset="100%" stop-color="#090d16"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#c084fc">
-        <animate attributeName="stop-color" values="#c084fc;#38bdf8;#a855f7;#c084fc" dur="6s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#f0abfc">
+        <animate attributeName="stop-color" values="#f0abfc;#38bdf8;#c084fc;#f0abfc" dur="6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#818cf8">
-        <animate attributeName="stop-color" values="#818cf8;#c084fc;#38bdf8;#818cf8" dur="6s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#e879f9;#38bdf8;#a855f7" dur="6s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" stop-color="#38bdf8">
-        <animate attributeName="stop-color" values="#38bdf8;#a855f7;#818cf8;#38bdf8" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="stop-color" values="#38bdf8;#c084fc;#e879f9;#38bdf8" dur="6s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
+    <linearGradient id="subGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
     <linearGradient id="borderGrad" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.7"/>
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0.75"/>
     </linearGradient>
     <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -47,19 +52,19 @@
     <line x1="680" y1="0" x2="680" y2="220"/>
   </g>
 
-  <rect x="330" y="34" width="190" height="24" rx="12" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.45"/>
-  <text x="425" y="50" text-anchor="middle" fill="#d8b4fe" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="600" letter-spacing="1.5">SOFTWARE &amp; WEB STUDIO</text>
+  <rect x="330" y="34" width="190" height="24" rx="12" fill="#a855f7" fill-opacity="0.16" stroke="#c084fc" stroke-opacity="0.5"/>
+  <text x="425" y="50" text-anchor="middle" fill="#e9d5ff" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="700" font-style="italic" letter-spacing="1.5">SOFTWARE &amp; WEB STUDIO</text>
 
-  <text x="425" y="114" text-anchor="middle" fill="url(#titleGrad)" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" letter-spacing="1.5">NetWise Software</text>
+  <text x="425" y="114" text-anchor="middle" fill="url(#titleGrad)" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="48" font-weight="900" font-style="italic" letter-spacing="1.5">NetWise Software</text>
 
-  <text x="425" y="148" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.8">Web Tasarım  •  Yazılım Geliştirme  •  Dijital Çözümler</text>
+  <text x="425" y="148" text-anchor="middle" fill="url(#subGrad)" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700" font-style="italic" letter-spacing="0.8">Web Tasarım  •  Yazılım Geliştirme  •  Dijital Çözümler</text>
 
-  <text x="425" y="182" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" letter-spacing="0.4">✨ Fikirleri teknolojiyle gerçeğe dönüştürüyoruz.</text>
+  <text x="425" y="182" text-anchor="middle" fill="#a5b4fc" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" font-weight="600" font-style="italic" letter-spacing="0.4">✨ Fikirleri teknolojiyle gerçeğe dönüştürüyoruz.</text>
 
-  <circle cx="52" cy="46" r="2.5" fill="#c084fc" opacity="0.8">
+  <circle cx="52" cy="46" r="2.5" fill="#f0abfc" opacity="0.85">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="798" cy="174" r="2.5" fill="#38bdf8" opacity="0.8">
+  <circle cx="798" cy="174" r="2.5" fill="#38bdf8" opacity="0.85">
     <animate attributeName="opacity" values="1;0.3;1" dur="3.5s" repeatCount="indefinite"/>
   </circle>
   <circle cx="785" cy="48" r="2" fill="#818cf8" opacity="0.6"/>
