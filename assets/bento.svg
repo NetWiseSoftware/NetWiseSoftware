@@ -1,0 +1,39 @@
+<svg width="850" height="175" viewBox="0 0 850 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Web & UI -->
+  <rect x="1" y="1" width="270" height="173" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="22" y="22" width="36" height="36" rx="9" fill="#18181b" stroke="#27272a"/>
+  <path d="M33 34L40 41L47 34M33 46H47" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="234" y="44" text-anchor="end" fill="#3f3f46" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">01</text>
+  <text x="22" y="88" fill="#fafafa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600">Web Tasarım &amp; UI/UX</text>
+  <text x="22" y="114" fill="#a1a1aa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5">Yüksek hızlı, modern ve kullanıcı</text>
+  <text x="22" y="133" fill="#a1a1aa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5">odaklı arayüz tasarımları.</text>
+  <line x1="22" y1="154" x2="80" y2="154" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Card 2: Software Engineering -->
+  <rect x="290" y="1" width="270" height="173" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="311" y="22" width="36" height="36" rx="9" fill="#18181b" stroke="#27272a"/>
+  <path d="M324 36L319 40L324 44M334 36L339 40L334 44M331 33L327 47" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="523" y="44" text-anchor="end" fill="#3f3f46" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">02</text>
+  <text x="311" y="88" fill="#fafafa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600">Yazılım Geliştirme</text>
+  <text x="311" y="114" fill="#a1a1aa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5">Temiz mimariye sahip, güvenli ve</text>
+  <text x="311" y="133" fill="#a1a1aa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5">ölçeklenebilir web uygulamaları.</text>
+  <line x1="311" y1="154" x2="369" y2="154" stroke="#a855f7" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Card 3: Digital Solutions -->
+  <rect x="579" y="1" width="270" height="173" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="600" y="22" width="36" height="36" rx="9" fill="#18181b" stroke="#27272a"/>
+  <circle cx="618" cy="40" r="7" stroke="#38bdf8" stroke-width="1.8"/>
+  <circle cx="618" cy="40" r="2.2" fill="#38bdf8"/>
+  <text x="812" y="44" text-anchor="end" fill="#3f3f46" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">03</text>
+  <text x="600" y="88" fill="#fafafa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600">Dijital Çözümler</text>
+  <text x="600" y="114" fill="#a1a1aa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5">Fikirden yayına kadar markalara</text>
+  <text x="600" y="133" fill="#a1a1aa" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5">özel uçtan uca dijital sistemler.</text>
+  <line x1="600" y1="154" x2="658" y2="154" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+</svg>
