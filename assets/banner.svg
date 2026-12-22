@@ -1,0 +1,67 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#130f26"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc">
+        <animate attributeName="stop-color" values="#c084fc;#38bdf8;#a855f7;#c084fc" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#818cf8">
+        <animate attributeName="stop-color" values="#818cf8;#c084fc;#38bdf8;#818cf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#a855f7;#818cf8;#38bdf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="850" height="220" rx="16" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="848" height="218" rx="15" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <ellipse cx="180" cy="60" rx="200" ry="110" fill="url(#glow1)"/>
+  <ellipse cx="690" cy="170" rx="220" ry="110" fill="url(#glow2)"/>
+
+  <g opacity="0.12" stroke="#94a3b8" stroke-width="0.6">
+    <line x1="0" y1="55" x2="850" y2="55"/>
+    <line x1="0" y1="110" x2="850" y2="110"/>
+    <line x1="0" y1="165" x2="850" y2="165"/>
+    <line x1="170" y1="0" x2="170" y2="220"/>
+    <line x1="340" y1="0" x2="340" y2="220"/>
+    <line x1="510" y1="0" x2="510" y2="220"/>
+    <line x1="680" y1="0" x2="680" y2="220"/>
+  </g>
+
+  <rect x="330" y="34" width="190" height="24" rx="12" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.45"/>
+  <text x="425" y="50" text-anchor="middle" fill="#d8b4fe" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="600" letter-spacing="1.5">SOFTWARE &amp; WEB STUDIO</text>
+
+  <text x="425" y="114" text-anchor="middle" fill="url(#titleGrad)" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" letter-spacing="1.5">NetWise Software</text>
+
+  <text x="425" y="148" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.8">Web Tasarım  •  Yazılım Geliştirme  •  Dijital Çözümler</text>
+
+  <text x="425" y="182" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" letter-spacing="0.4">✨ Fikirleri teknolojiyle gerçeğe dönüştürüyoruz.</text>
+
+  <circle cx="52" cy="46" r="2.5" fill="#c084fc" opacity="0.8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="798" cy="174" r="2.5" fill="#38bdf8" opacity="0.8">
+    <animate attributeName="opacity" values="1;0.3;1" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="785" cy="48" r="2" fill="#818cf8" opacity="0.6"/>
+  <circle cx="66" cy="172" r="2" fill="#c084fc" opacity="0.6"/>
+</svg>
